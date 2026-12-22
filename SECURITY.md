@@ -38,6 +38,8 @@ Não envie senhas, dados de cartão nem dados de outras pessoas. A resposta sai 
 | Senha | Fica embaralhada no serviço de login, e ninguém consegue ler |
 | Cartão | É digitado na página do Asaas. O Human3D não guarda o número nem o código |
 | Liberação do plano | Só depois que o Asaas confirma o pagamento ao servidor |
+| Verificação em duas etapas | Você liga em Configurações, com um aplicativo de autenticação |
+| Aparelhos | Você vê os aparelhos conectados e os últimos logins, e desconecta qualquer um |
 | Abuso | Há limite de tentativas e de pedidos |
 | Rastreamento | Sem anúncios e sem ferramentas de rastreamento |
 
@@ -46,7 +48,8 @@ Nenhum sistema é totalmente seguro. Se acontecer um incidente que possa causar 
 ## Cuide da sua conta
 
 - Use uma senha que você não usa em outro lugar.
-- Se achar que alguém entrou na sua conta, troque a senha em [Configurações, Segurança](https://human3d.pages.dev/configuracoes/seguranca).
+- Ligue a verificação em duas etapas em [Configurações, Segurança](https://human3d.pages.dev/configuracoes/seguranca).
+- Se achar que alguém entrou na sua conta, troque a senha e desconecte os outros aparelhos, no mesmo lugar.
 - Confira o endereço antes de entrar: `human3d.pages.dev`.
 - O Human3D não pede a sua senha por mensagem.
 

@@ -43,7 +43,7 @@ Atlas de anatomia humana em 3D, em português. Você abre uma parte do corpo, gi
 | Documento | Assunto |
 | --- | --- |
 | [Segurança](SECURITY.md) | Como a conta é protegida e como avisar de uma falha |
-| [Privacidade](PRIVACIDADE.md) | Quais dados são guardados e como pedir para apagar |
+| [Privacidade](PRIVACIDADE.md) | Quais dados são guardados e como apagar |
 | [Termos de uso](TERMOS.md) | Resumo das regras |
 | [Acessibilidade](ACESSIBILIDADE.md) | Teclado, contraste, texto maior e menos movimento |
 | [Referências](REFERENCIAS.md) | Livros e materiais usados nas apostilas |

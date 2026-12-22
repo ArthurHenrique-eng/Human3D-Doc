@@ -21,9 +21,9 @@ A conta diz ao servidor quais partes o seu plano abre.
 
 Olhe a caixa de spam e confira se o endereço foi digitado certo. Você também pode entrar com o Google.
 
-## Apareceu "Sem conexão com o servidor"
+## Apareceu "O servidor está acordando"
 
-O servidor pode estar acordando depois de um tempo parado. Espere um minuto e tente de novo.
+É normal depois de um tempo sem uso. Pode levar até um minuto, e a página continua sozinha. Se aparecer "Sem conexão com o servidor", confira a sua internet e tente de novo.
 
 ## O 3D está lento ou não abre
 
@@ -47,7 +47,7 @@ Não. Seus dados de estudo continuam guardados.
 
 ## Como apago a minha conta?
 
-Peça pelo link no fim de [Privacidade](../PRIVACIDADE.md). A resposta sai em até 15 dias. Os dados de estudo você mesmo apaga em Configurações, Privacidade.
+Em [Configurações, Conta](https://human3d.pages.dev/configuracoes/conta). Vale na hora e não dá para desfazer. Veja antes [o que acontece ao excluir a conta](../PRIVACIDADE.md#o-que-acontece-ao-excluir-a-conta).
 
 ## Posso usar o conteúdo em um trabalho?
 

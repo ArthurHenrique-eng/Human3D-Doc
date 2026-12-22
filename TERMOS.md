@@ -15,6 +15,7 @@ Resumo das regras. O texto que vale é o publicado em [human3d.pages.dev/termos]
 - **Vitalício:** é pago uma vez e vale enquanto o Human3D existir.
 - **Cancelar:** quando quiser, sem multa. O plano fica aberto até o fim do mês pago.
 - **Trocar de plano mensal:** vale a partir da próxima cobrança. O Vitalício vale na hora, depois do pagamento.
+- **Excluir a conta:** você mesmo faz, em Configurações, Conta. Vale na hora e não devolve valores já pagos.
 - **Desistir:** nos 7 dias depois de uma compra, com devolução do que foi pago nela.
 
 ## O que não é permitido

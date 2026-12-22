@@ -18,6 +18,11 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Página de assinatura e pagamento, com cancelamento e desistência em 7 dias.
 - Troca entre planos mensais, que vale a partir da próxima cobrança. O Vitalício vale na hora, depois do pagamento.
 
+**Conta e segurança**
+
+- Verificação em duas etapas, aparelhos conectados e últimos logins, em Configurações, Segurança.
+- Exclusão da conta inteira pelo próprio site, em Configurações, Conta.
+
 **Site**
 
 - Visual novo em todas as páginas, com tema claro e escuro.

@@ -44,6 +44,12 @@ O plano fica aberto por mais 3 dias depois do fim do mês pago. Sem pagamento at
 
 O aviso sai com pelo menos 30 dias de antecedência, e você pode cancelar antes de pagar o valor novo.
 
+## Fale com a gente
+
+**[Falar sobre a minha assinatura](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Assinatura%20e%20pagamento&body=Ol%C3%A1%21%20Preciso%20de%20ajuda%20com%20a%20minha%20assinatura.%0D%0A%0D%0AE-mail%20da%20minha%20conta%20no%20Human3D%3A%20%0D%0A%0D%0APlano%3A%20%0D%0A%0D%0AData%20da%20cobran%C3%A7a%2C%20se%20houver%3A%20%0D%0A%0D%0AO%20que%20aconteceu%3A%20%0D%0A%0D%0A%28N%C3%A3o%20envie%20n%C3%BAmero%20de%20cart%C3%A3o%20nem%20senha.%29)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

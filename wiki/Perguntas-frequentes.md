@@ -7,7 +7,7 @@
 
 # Perguntas frequentes
 
-Não achou a sua dúvida? Veja [Suporte](../SUPPORT.md).
+Não achou a sua dúvida? Escreva pelo link no fim desta página.
 
 ## Preciso pagar para usar?
 
@@ -47,7 +47,7 @@ Não. Seus dados de estudo continuam guardados.
 
 ## Como apago a minha conta?
 
-Peça pelo contato da [Política de privacidade](https://human3d.pages.dev/privacidade). A resposta sai em até 15 dias. Os dados de estudo você mesmo apaga em Configurações, Privacidade.
+Peça pelo link no fim de [Privacidade](../PRIVACIDADE.md). A resposta sai em até 15 dias. Os dados de estudo você mesmo apaga em Configurações, Privacidade.
 
 ## Posso usar o conteúdo em um trabalho?
 
@@ -64,6 +64,12 @@ O modelo tem mais peças do que as apostilas descrevem. Sem uma fonte, a peça a
 ## Onde está o código do site?
 
 Ele não é público. Este repositório tem só a documentação.
+
+## Fale com a gente
+
+**[Enviar a minha pergunta](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Perguntas%20frequentes&body=Ol%C3%A1%21%20N%C3%A3o%20encontrei%20a%20resposta%20nas%20perguntas%20frequentes.%0D%0A%0D%0AMinha%20pergunta%3A%20%0D%0A%0D%0AO%20que%20eu%20j%C3%A1%20tentei%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
 
 ---
 

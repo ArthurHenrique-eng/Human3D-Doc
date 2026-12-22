@@ -35,6 +35,12 @@ Os modelos foram limpos, divididos por parte do corpo e por camada, simplificado
 
 A fonte Archivo, usada no banner e no site, segue a SIL Open Font License 1.1.
 
+## Fale com a gente
+
+**[Falar sobre créditos ou licenças](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Cr%C3%A9ditos%20e%20licen%C3%A7as&body=Ol%C3%A1%21%20Quero%20falar%20sobre%20cr%C3%A9ditos%20ou%20licen%C3%A7as.%0D%0A%0D%0AModelo%20ou%20autor%3A%20%0D%0A%0D%0AMinha%20d%C3%BAvida%20ou%20corre%C3%A7%C3%A3o%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](README.md) · [Abrir o Human3D](https://human3d.pages.dev)

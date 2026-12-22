@@ -43,7 +43,13 @@ Há mais teclas no recurso extra [Atalhos de teclado](wiki/Recursos-extras.md#at
 
 ## Encontrou uma barreira?
 
-[Conte para a gente](SUPPORT.md): diga a página, o que você tentou fazer e qual leitor de tela, navegador ou aparelho usa.
+Escreva pelo link no fim desta página: diga a página, o que você tentou fazer e qual leitor de tela, navegador ou aparelho usa.
+
+## Fale com a gente
+
+**[Contar uma barreira](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Acessibilidade&body=Ol%C3%A1%21%20Encontrei%20uma%20dificuldade%20de%20acessibilidade.%0D%0A%0D%0AP%C3%A1gina%3A%20%0D%0A%0D%0AO%20que%20eu%20tentei%20fazer%3A%20%0D%0A%0D%0AO%20que%20aconteceu%3A%20%0D%0A%0D%0ALeitor%20de%20tela%20ou%20recurso%20que%20eu%20uso%2C%20se%20houver%3A%20%0D%0A%0D%0AAparelho%20e%20navegador%20que%20eu%20uso%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
 
 ---
 

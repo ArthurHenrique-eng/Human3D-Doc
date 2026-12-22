@@ -29,7 +29,13 @@ Conte o que você queria fazer e em qual momento do estudo sentiu falta. O probl
 
 ## Onde enviar
 
-Abra uma issue neste repositório ou use o contato dos [Termos de uso do site](https://human3d.pages.dev/termos). Para falhas de segurança, siga [Segurança](SECURITY.md) e não abra issue. Leia também o [código de conduta](CODE_OF_CONDUCT.md).
+Escreva pelo link no fim desta página ou abra uma issue neste repositório. Para falhas de segurança, siga [Segurança](SECURITY.md) e não abra issue. Leia também o [código de conduta](CODE_OF_CONDUCT.md).
+
+## Fale com a gente
+
+**[Enviar uma correção ou sugestão](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Como%20colaborar&body=Ol%C3%A1%21%20Quero%20enviar%20uma%20corre%C3%A7%C3%A3o%20ou%20sugest%C3%A3o.%0D%0A%0D%0AParte%20do%20corpo%20e%20estrutura%3A%20%0D%0A%0D%0AO%20que%20est%C3%A1%20hoje%3A%20%0D%0A%0D%0AO%20que%20eu%20sugiro%3A%20%0D%0A%0D%0AFonte%20%28livro%2C%20edi%C3%A7%C3%A3o%20e%20p%C3%A1gina%29%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
 
 ---
 

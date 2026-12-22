@@ -48,6 +48,12 @@ As fichas foram tiradas de 14 módulos de apostilas, que citam as fontes abaixo.
 | 13 | Anatomia dentária, periodontal e da cavidade oral |
 | 14 | Odontologia anatômica e bucomaxilofacial |
 
+## Fale com a gente
+
+**[Falar sobre uma referência](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Refer%C3%AAncias&body=Ol%C3%A1%21%20Quero%20falar%20sobre%20uma%20refer%C3%AAncia.%0D%0A%0D%0AObra%20ou%20m%C3%B3dulo%3A%20%0D%0A%0D%0AO%20que%20precisa%20ser%20corrigido%20ou%20inclu%C3%ADdo%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](README.md) · [Abrir o Human3D](https://human3d.pages.dev)

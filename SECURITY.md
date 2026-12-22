@@ -11,7 +11,7 @@ Como o Human3D protege a sua conta e o que fazer se você encontrar uma falha.
 
 ## Avisar de uma falha
 
-Fale pelo contato publicado nos [Termos de uso do site](https://human3d.pages.dev/termos). **Não abra uma issue pública** com detalhes de uma falha: assim ela pode ser corrigida antes de alguém se aproveitar dela.
+Escreva pelo link **Avisar de uma falha**, no fim desta página: o e-mail já abre com um roteiro. **Não abra uma issue pública** com detalhes de uma falha: assim ela pode ser corrigida antes de alguém se aproveitar dela.
 
 Conte:
 
@@ -49,6 +49,12 @@ Nenhum sistema é totalmente seguro. Se acontecer um incidente que possa causar 
 - Se achar que alguém entrou na sua conta, troque a senha em [Configurações, Segurança](https://human3d.pages.dev/configuracoes/seguranca).
 - Confira o endereço antes de entrar: `human3d.pages.dev`.
 - O Human3D não pede a sua senha por mensagem.
+
+## Fale com a gente
+
+**[Avisar de uma falha](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Seguran%C3%A7a&body=Ol%C3%A1%21%20Encontrei%20uma%20poss%C3%ADvel%20falha%20de%20seguran%C3%A7a.%0D%0A%0D%0AP%C3%A1gina%20onde%20acontece%3A%20%0D%0A%0D%0APasso%20a%20passo%20para%20repetir%3A%0D%0A1.%20%0D%0A2.%20%0D%0A3.%20%0D%0A%0D%0AO%20que%20algu%C3%A9m%20conseguiria%20fazer%20com%20ela%3A%20%0D%0A%0D%0AAparelho%20e%20navegador%20que%20eu%20uso%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
 
 ---
 

@@ -107,6 +107,12 @@ Com o recurso ligado, estas são as teclas iniciais. Você pode trocar cada uma.
 | <kbd>M</kbd> | Mostrar tudo de novo |
 | <kbd>F</kbd> | Tela cheia |
 
+## Fale com a gente
+
+**[Falar sobre um recurso extra](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Recursos%20extras&body=Ol%C3%A1%21%20Quero%20falar%20sobre%20um%20recurso%20extra.%0D%0A%0D%0ANome%20do%20recurso%3A%20%0D%0A%0D%0AO%20que%20aconteceu%20ou%20o%20que%20eu%20sugiro%3A%20%0D%0A%0D%0AAparelho%20e%20navegador%20que%20eu%20uso%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

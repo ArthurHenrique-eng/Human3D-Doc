@@ -25,7 +25,13 @@ Este espaço é para estudantes, professores e profissionais falarem sobre o Hum
 
 ## O que pode acontecer
 
-A mensagem pode ser editada ou apagada, e a pessoa pode ser impedida de participar. Para relatar um problema, use o contato indicado em [Suporte](SUPPORT.md).
+A mensagem pode ser editada ou apagada, e a pessoa pode ser impedida de participar. Para relatar um problema, escreva pelo link no fim desta página.
+
+## Fale com a gente
+
+**[Relatar um problema de conduta](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20C%C3%B3digo%20de%20conduta&body=Ol%C3%A1%21%20Quero%20relatar%20um%20problema%20de%20conduta.%0D%0A%0D%0AOnde%20aconteceu%20%28link%29%3A%20%0D%0A%0D%0AO%20que%20aconteceu%3A%20%0D%0A%0D%0AQuando%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
 
 ---
 

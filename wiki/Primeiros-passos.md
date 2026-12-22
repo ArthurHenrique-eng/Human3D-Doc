@@ -37,6 +37,12 @@ Em [Explorar](https://human3d.pages.dev/explorar), abra a parte escolhida e toqu
 > [!TIP]
 > Confira com a conta gratuita se o 3D funciona bem no seu aparelho antes de assinar.
 
+## Fale com a gente
+
+**[Pedir ajuda para começar](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Primeiros%20passos&body=Ol%C3%A1%21%20Preciso%20de%20ajuda%20para%20come%C3%A7ar%20a%20usar%20o%20Human3D.%0D%0A%0D%0APasso%20em%20que%20eu%20parei%20%28criar%20conta%2C%20confirmar%20o%20e-mail%2C%20escolher%20a%20parte%20ou%20abrir%20o%203D%29%3A%20%0D%0A%0D%0AO%20que%20apareceu%20na%20tela%3A%20%0D%0A%0D%0AAparelho%20e%20navegador%20que%20eu%20uso%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

@@ -28,6 +28,12 @@ Resumo das regras. O texto que vale é o publicado em [human3d.pages.dev/termos]
 
 Você pode estudar com os textos, imprimir para uso próprio e citar trechos com a fonte. Os modelos 3D seguem as licenças Creative Commons de cada autor, listadas em [Créditos e licenças](CREDITOS.md). Nada aqui diminui o que essas licenças permitem.
 
+## Fale com a gente
+
+**[Perguntar sobre os Termos](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Termos%20de%20uso&body=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20Termos%20de%20uso.%0D%0A%0D%0AParte%20do%20texto%3A%20%0D%0A%0D%0AMinha%20d%C3%BAvida%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](README.md) · [Abrir o Human3D](https://human3d.pages.dev)

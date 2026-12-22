@@ -31,6 +31,12 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - As quatro partes do corpo usam os modelos do Z-Anatomy, com camadas novas: articulações, inserções, fáscias, revestimentos e pele.
 - Vistas próprias de pelve feminina, orelha e dentição decídua.
 
+## Fale com a gente
+
+**[Comentar uma novidade](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Novidades&body=Ol%C3%A1%21%20Quero%20comentar%20uma%20novidade%20do%20Human3D.%0D%0A%0D%0ANovidade%3A%20%0D%0A%0D%0AO%20que%20eu%20achei%20ou%20o%20que%20percebi%20de%20diferente%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](README.md) · [Abrir o Human3D](https://human3d.pages.dev)

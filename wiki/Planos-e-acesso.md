@@ -42,6 +42,12 @@ Abre outra parte do corpo por 30 dias. Ele conta no mês em que você usa, e o q
 
 Para pagar, cancelar ou desistir, veja [Assinatura e pagamento](Assinatura.md).
 
+## Fale com a gente
+
+**[Perguntar sobre os planos](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Planos%20e%20acesso&body=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20planos.%0D%0A%0D%0AMeu%20plano%20hoje%3A%20%0D%0A%0D%0APlano%20que%20me%20interessa%3A%20%0D%0A%0D%0AMinha%20d%C3%BAvida%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

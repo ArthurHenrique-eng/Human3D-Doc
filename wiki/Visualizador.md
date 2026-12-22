@@ -52,6 +52,12 @@ Dissecção virtual, exploração guiada, desafio de identificação, comparaç�
 
 Todos os planos têm a mesma interatividade. O que muda é [quantas partes do corpo](Planos-e-acesso.md) cada um abre.
 
+## Fale com a gente
+
+**[Contar um problema no 3D](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Visualizador%203D&body=Ol%C3%A1%21%20Quero%20falar%20sobre%20o%20visualizador%203D.%0D%0A%0D%0AParte%20do%20corpo%20e%20estrutura%3A%20%0D%0A%0D%0AO%20que%20aconteceu%3A%20%0D%0A%0D%0AO%20que%20eu%20esperava%3A%20%0D%0A%0D%0AAparelho%20e%20navegador%20que%20eu%20uso%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

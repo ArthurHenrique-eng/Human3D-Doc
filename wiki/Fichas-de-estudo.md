@@ -37,6 +37,12 @@ Os 32 permanentes e os 20 decíduos têm fichas próprias, com blocos como morfo
 
 As obras citadas estão em [Referências](../REFERENCIAS.md).
 
+## Fale com a gente
+
+**[Avisar de um erro em uma ficha](mailto:arthurhpb7@gmail.com?subject=Human3D%3A%20Fichas%20de%20estudo&body=Ol%C3%A1%21%20Encontrei%20um%20poss%C3%ADvel%20erro%20em%20uma%20ficha.%0D%0A%0D%0AEstrutura%20e%20parte%20do%20corpo%3A%20%0D%0A%0D%0ATrecho%20com%20erro%3A%20%0D%0A%0D%0ATexto%20certo%3A%20%0D%0A%0D%0AFonte%20%28livro%2C%20edi%C3%A7%C3%A3o%20e%20p%C3%A1gina%29%3A%20)**
+
+O e-mail abre com o assunto e um começo prontos: é só completar. Se nada abrir, escreva para `arthurhpb7@gmail.com`.
+
 ---
 
 [Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

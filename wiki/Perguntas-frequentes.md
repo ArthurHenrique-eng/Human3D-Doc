@@ -1,0 +1,70 @@
+<a href="https://human3d.pages.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../imagens/banner/perguntas-frequentes-escuro.webp">
+    <img src="../imagens/banner/perguntas-frequentes-claro.webp" alt="Human3D: Perguntas frequentes" width="100%">
+  </picture>
+</a>
+
+# Perguntas frequentes
+
+Não achou a sua dúvida? Veja [Suporte](../SUPPORT.md).
+
+## Preciso pagar para usar?
+
+Não. A conta gratuita abre uma parte do corpo à sua escolha, com o 3D e as fichas completas dela.
+
+## Por que o 3D pede uma conta?
+
+A conta diz ao servidor quais partes o seu plano abre.
+
+## O e-mail de confirmação não chegou
+
+Olhe a caixa de spam e confira se o endereço foi digitado certo. Você também pode entrar com o Google.
+
+## Apareceu "Sem conexão com o servidor"
+
+O servidor pode estar acordando depois de um tempo parado. Espere um minuto e tente de novo.
+
+## O 3D está lento ou não abre
+
+Feche outras abas, atualize o navegador e confira se a aceleração de hardware está ligada. Em aparelhos que não conseguem mostrar o modelo, o site abre uma versão leve.
+
+## Paguei e o plano não abriu
+
+A confirmação costuma levar segundos. Se passar de um dia, fale pelo [suporte](../SUPPORT.md).
+
+## Se eu trocar de plano, quando muda?
+
+Entre planos mensais, na próxima cobrança. No Vitalício, na hora, assim que o pagamento é confirmado. Veja [Assinatura e pagamento](Assinatura.md#trocar-de-plano).
+
+## Posso trocar a parte do corpo que escolhi?
+
+Sim, uma vez a cada 30 dias, em Minha conta.
+
+## Se eu voltar para a conta gratuita, perco minhas anotações?
+
+Não. Seus dados de estudo continuam guardados.
+
+## Como apago a minha conta?
+
+Peça pelo contato da [Política de privacidade](https://human3d.pages.dev/privacidade). A resposta sai em até 15 dias. Os dados de estudo você mesmo apaga em Configurações, Privacidade.
+
+## Posso usar o conteúdo em um trabalho?
+
+Pode citar trechos com a fonte. Para os modelos 3D, siga a licença de cada autor em [Créditos e licenças](../CREDITOS.md).
+
+## Há modelo do corpo feminino?
+
+O corpo principal é masculino, porque a base usada é assim. A parte Quadril e pelve tem a vista Pelve feminina, com útero, ovários e tubas uterinas.
+
+## Por que algumas estruturas não têm ficha?
+
+O modelo tem mais peças do que as apostilas descrevem. Sem uma fonte, a peça aparece só com o nome.
+
+## Onde está o código do site?
+
+Ele não é público. Este repositório tem só a documentação.
+
+---
+
+[Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

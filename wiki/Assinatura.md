@@ -1,0 +1,49 @@
+<a href="https://human3d.pages.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../imagens/banner/assinatura-e-pagamento-escuro.webp">
+    <img src="../imagens/banner/assinatura-e-pagamento-claro.webp" alt="Human3D: Assinatura e pagamento" width="100%">
+  </picture>
+</a>
+
+# Assinatura e pagamento
+
+Você resolve tudo em [Minha conta, Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura). As regras completas estão nos [Termos de uso](https://human3d.pages.dev/termos).
+
+## Pagar
+
+| | Planos mensais | Vitalício |
+| --- | --- | --- |
+| **Forma** | Cartão de crédito | Pix ou cartão de crédito |
+| **Renovação** | Todo mês, até você cancelar | Não tem |
+
+O pagamento é feito na página do Asaas. O plano abre quando o Asaas confirma o pagamento, o que costuma levar segundos.
+
+## Cancelar
+
+Sem multa e sem prazo mínimo. O cancelamento vale para as próximas cobranças: **o plano continua aberto até o fim do mês que você já pagou**.
+
+## Desistir em 7 dias
+
+Nos 7 dias depois de uma compra, você pode desistir sem explicar o motivo e receber tudo de volta. Vale também para a primeira cobrança de um plano novo, depois de uma troca. Nesse caso, o acesso do plano termina na hora. O estorno vai para o mesmo meio de pagamento.
+
+## Trocar de plano
+
+| Troca | Quando vale |
+| --- | --- |
+| De um plano mensal para outro, para cima ou para baixo | **Na próxima cobrança.** Até lá, o plano atual continua e nada é cobrado na hora |
+| De qualquer plano para o Vitalício | **Na hora**, assim que o pagamento é confirmado |
+
+- A troca entre planos mensais pode ser desfeita até a cobrança, em Minha conta, no botão Gerenciar.
+- Ao comprar o Vitalício, o plano mensal é cancelado sem nova cobrança. O mês já pago não é devolvido.
+
+## Se a cobrança falhar
+
+O plano fica aberto por mais 3 dias depois do fim do mês pago. Sem pagamento até lá, a conta volta para a gratuita. Seus dados de estudo continuam guardados.
+
+## Se o preço mudar
+
+O aviso sai com pelo menos 30 dias de antecedência, e você pode cancelar antes de pagar o valor novo.
+
+---
+
+[Voltar ao início da documentação](../README.md) · [Abrir o Human3D](https://human3d.pages.dev)

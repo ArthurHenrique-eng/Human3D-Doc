@@ -67,7 +67,7 @@ Elas foram tiradas de apostilas feitas pelo responsável pelo Human3D com ajuda 
 
 ## Tenho 16 ou 17 anos. Posso usar?
 
-Pode criar a conta com a autorização do seu responsável. Menores de 16 anos não podem.
+Pode criar a conta gratuita com a autorização do seu responsável. Os planos pagos são para quem tem 18 anos ou mais. Menores de 16 anos não podem criar conta.
 
 ## Como denuncio um conteúdo?
 

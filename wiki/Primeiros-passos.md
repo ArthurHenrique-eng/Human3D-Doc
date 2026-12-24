@@ -19,7 +19,7 @@ Abra [Criar conta](https://human3d.pages.dev/cadastro) e entre com o Google, ou 
 
 ## 2. Aceite os Termos
 
-Na primeira entrada, o site mostra os [Termos de uso](https://human3d.pages.dev/termos) e a [Política de privacidade](https://human3d.pages.dev/privacidade).
+Na primeira entrada, o site mostra os [Termos de uso](https://human3d.pages.dev/termos) e a [Política de privacidade](https://human3d.pages.dev/privacidade) e pergunta a sua faixa de idade: 18 anos ou mais, ou 16 e 17 com autorização do responsável. Quando os textos mudam, a pergunta aparece de novo.
 
 ## 3. Escolha a parte do corpo
 

@@ -26,6 +26,8 @@ Resumo da política. O texto que vale é o publicado em [human3d.pages.dev/priva
 | Valor, data, forma e situação das cobranças, e o código do seu cadastro no Asaas | Controlar a assinatura e cumprir as regras fiscais e do consumidor |
 | Preferências, recursos ligados e estruturas que você já estudou | Deixar o site igual em todos os seus aparelhos |
 | Dados de estudo, só com o recurso ligado | Mostrar suas anotações, listas e progresso |
+| Faixa de idade que você marcou: 16 ou 17 anos, ou 18 ou mais. Não pedimos data de nascimento | Cumprir as regras de proteção de adolescentes |
+| Comprovantes de pagamento, cancelamento, troca e desistência | Entregar a confirmação que a lei pede |
 | Versão dos Termos que você aceitou | Registrar o aceite |
 | Data, hora, endereço IP e navegador das entradas | Evitar invasão e abuso |
 | Chave do aplicativo de autenticação, só se você ligar a verificação em duas etapas | Conferir os códigos |
@@ -38,6 +40,7 @@ Não pedimos dados de saúde. Evite escrever dados sensíveis, seus ou de pacien
 | --- | --- |
 | Conta, plano, aceite e estudo | Enquanto a conta existir. Os de estudo você apaga quando quiser |
 | Pagamentos | 5 anos depois do pagamento |
+| Comprovantes | Até 5 anos, enquanto a conta existir |
 | Entradas na conta | 6 meses, ou enquanto o aparelho continuar conectado |
 
 ## Empresas que fazem o site funcionar
@@ -59,10 +62,11 @@ A Lei Geral de Proteção de Dados (LGPD, art. 18) garante, de graça: saber qua
 **Você mesmo faz pelo site:**
 
 - mudar o nome em [Minha conta](https://human3d.pages.dev/conta);
-- baixar ou apagar os dados de estudo em [Configurações, Privacidade](https://human3d.pages.dev/configuracoes/privacidade);
+- baixar uma cópia de tudo o que temos sobre você em [Configurações, Privacidade](https://human3d.pages.dev/configuracoes/privacidade);
+- apagar os dados de estudo, no mesmo lugar;
 - excluir a conta inteira em [Configurações, Conta](https://human3d.pages.dev/configuracoes/conta).
 
-**Por e-mail**, pelo link no fim desta página: receber uma cópia dos dados, corrigir algo ou fazer outro pedido. A resposta sai em até 15 dias.
+**Por e-mail**, pelo link no fim desta página: corrigir algo ou fazer outro pedido. A resposta sai em até 15 dias.
 
 ### O que acontece ao excluir a conta
 

@@ -14,6 +14,8 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 **Compra**
 
 - Antes de pagar, o site mostra um resumo do pedido para conferir, com opção de voltar.
+- Comprovante de cada pagamento, cancelamento, troca e desistência, para imprimir ou salvar em PDF.
+- Com 16 ou 17 anos, a conta é só a gratuita.
 
 **Conteúdo**
 
@@ -25,7 +27,10 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Página [Denunciar conteúdo](https://human3d.pages.dev/denunciar), sem precisar de conta, com resposta em até 5 dias.
 - Página [Acessibilidade](https://human3d.pages.dev/acessibilidade), com o que funciona e o que ainda falta.
 - Idade indicada no cadastro e nos planos: 16 anos ou mais.
+- Termos de uso e Política de privacidade novos. O site pede o aceite de novo, com a sua faixa de idade.
 - Cada versão dos Termos e da Política pode ser baixada e continua disponível.
+- A cópia dos seus dados, em Configurações, Privacidade, agora traz tudo: cadastro, plano, pagamentos, aceites e entradas na conta.
+- Os prazos de guarda são cumpridos por uma limpeza automática, todos os dias.
 
 ## 22 de dezembro de 2026
 

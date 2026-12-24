@@ -17,6 +17,8 @@ Resumo das regras. O texto que vale é o publicado em [human3d.pages.dev/termos]
 - **Trocar de plano mensal:** vale a partir da próxima cobrança. O Vitalício vale na hora, depois do pagamento.
 - **Excluir a conta:** você mesmo faz, em Configurações, Conta. Vale na hora e não devolve valores já pagos.
 - **Conferir antes de pagar:** o site mostra o resumo do pedido, com o preço, a renovação e o direito de desistir, e deixa voltar para trocar de plano.
+- **Comprovante:** cada pagamento, cancelamento, troca e desistência gera um comprovante na conta, com a versão dos Termos que valia. Dá para imprimir ou salvar em PDF.
+- **16 e 17 anos:** a conta é só a gratuita. A compra de um plano é de quem tem 18 anos ou mais.
 - **Desistir:** nos 7 dias depois de uma compra, com devolução do que foi pago nela (Código de Defesa do Consumidor, art. 49).
 
 ## O que não é permitido

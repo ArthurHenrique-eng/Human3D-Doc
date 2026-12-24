@@ -23,7 +23,12 @@ Cada ficha reúne o que as apostilas dizem sobre uma estrutura.
 - Os dados de estudo, que mudam com o tipo. Um osso traz os acidentes ósseos, por exemplo.
 - Ligações para outras estruturas, nos nomes sublinhados.
 - A fonte: o módulo e a página da apostila.
-- A situação da revisão do texto.
+- A situação da revisão do texto. Hoje todas dizem "Conferida com a apostila. Ainda não revisada por um profissional da área."
+- O link **Avisar um erro**, que já abre o aviso com a ficha indicada.
+
+## Quem escreveu
+
+As apostilas foram feitas pelo responsável pelo Human3D com ajuda de inteligência artificial, a partir de livros e materiais de universidades. Os textos das fichas foram tirados delas. Uma ficha só passa a "revisada" quando um profissional da área revisa e autoriza mostrar o nome.
 
 ## Os dentes
 

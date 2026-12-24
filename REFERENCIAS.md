@@ -7,7 +7,7 @@
 
 # Referências
 
-As fichas foram tiradas de 14 módulos de apostilas, que citam as fontes abaixo. A mesma lista está em [human3d.pages.dev/referencias](https://human3d.pages.dev/referencias).
+As fichas foram tiradas de 14 módulos de apostilas, feitas pelo responsável pelo Human3D com ajuda de inteligência artificial, a partir das fontes abaixo. A mesma lista está em [human3d.pages.dev/referencias](https://human3d.pages.dev/referencias).
 
 ## Livros
 

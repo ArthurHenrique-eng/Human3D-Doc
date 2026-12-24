@@ -13,6 +13,8 @@ Do cadastro à primeira ficha, em quatro passos.
 
 ## 1. Crie a conta
 
+É preciso ter 18 anos, ou 16 e 17 com autorização do responsável.
+
 Abra [Criar conta](https://human3d.pages.dev/cadastro) e entre com o Google, ou use e-mail e senha. Com e-mail, abra a mensagem de confirmação e toque no link antes de entrar. Se ela não chegar, olhe a caixa de spam.
 
 ## 2. Aceite os Termos

@@ -15,7 +15,7 @@ Você pode ajudar apontando erros e sugerindo melhorias. O código do site não 
 2. O trecho que está errado.
 3. O texto certo, com a fonte: livro, edição e página.
 
-Sem a fonte, a correção demora mais, porque o texto precisa ser conferido.
+Sem a fonte, a correção demora mais, porque o texto precisa ser conferido. Você também pode usar o link **Avisar um erro**, no fim de cada ficha do site.
 
 ## Problema no 3D
 

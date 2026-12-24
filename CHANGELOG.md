@@ -9,6 +9,24 @@
 
 O que mudou no Human3D, do mais novo para o mais antigo.
 
+## 24 de dezembro de 2026
+
+**Compra**
+
+- Antes de pagar, o site mostra um resumo do pedido para conferir, com opção de voltar.
+
+**Conteúdo**
+
+- Cada ficha diz se já foi revisada por um profissional da área. Hoje, nenhuma foi.
+- Referências e Sobre contam que as apostilas foram feitas com ajuda de inteligência artificial.
+
+**Direitos**
+
+- Página [Denunciar conteúdo](https://human3d.pages.dev/denunciar), sem precisar de conta, com resposta em até 5 dias.
+- Página [Acessibilidade](https://human3d.pages.dev/acessibilidade), com o que funciona e o que ainda falta.
+- Idade indicada no cadastro e nos planos: 16 anos ou mais.
+- Cada versão dos Termos e da Política pode ser baixada e continua disponível.
+
 ## 22 de dezembro de 2026
 
 **Planos**

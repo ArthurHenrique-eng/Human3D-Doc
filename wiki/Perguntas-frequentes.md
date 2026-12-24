@@ -61,6 +61,18 @@ O corpo principal é masculino, porque a base usada é assim. A parte Quadril e 
 
 O modelo tem mais peças do que as apostilas descrevem. Sem uma fonte, a peça aparece só com o nome.
 
+## Quem escreveu as fichas?
+
+Elas foram tiradas de apostilas feitas pelo responsável pelo Human3D com ajuda de inteligência artificial. Cada ficha mostra a fonte e se já foi revisada por um profissional. Veja [Fichas de estudo](Fichas-de-estudo.md#quem-escreveu).
+
+## Tenho 16 ou 17 anos. Posso usar?
+
+Pode criar a conta com a autorização do seu responsável. Menores de 16 anos não podem.
+
+## Como denuncio um conteúdo?
+
+Em [Denunciar conteúdo](https://human3d.pages.dev/denunciar), de graça e sem conta. A resposta sai em até 5 dias.
+
 ## Onde está o código do site?
 
 Ele não é público. Este repositório tem só a documentação.

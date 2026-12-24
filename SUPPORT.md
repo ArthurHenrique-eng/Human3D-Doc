@@ -14,6 +14,8 @@ Antes de escrever, veja se a resposta está nas [perguntas frequentes](wiki/Perg
 | Conta ou pagamento | Pelo link no fim desta página |
 | Dados pessoais | Pelo link no fim de [Privacidade](PRIVACIDADE.md) |
 | Falha de segurança | Pelo link no fim de [Segurança](SECURITY.md) |
+| Conteúdo ilegal, sem autorização ou que fere direitos | Em [Denunciar conteúdo](https://human3d.pages.dev/denunciar), sem precisar de conta |
+| Barreira de acessibilidade | Pelo link no fim de [Acessibilidade](ACESSIBILIDADE.md) |
 | Erro em uma ficha ou no 3D, ou uma sugestão | Como explica [Como colaborar](CONTRIBUTING.md) |
 | Cancelar ou desistir da compra | Direto no site, em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura) |
 

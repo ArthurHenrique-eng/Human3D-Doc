@@ -20,7 +20,7 @@ Atlas de anatomia humana em 3D, em português. Você abre uma parte do corpo, gi
 | | |
 | --- | --- |
 | **4 partes do corpo** | Cabeça e pescoço, tronco e braços, quadril e pelve, pernas e pés |
-| **423 fichas de estudo** | Tiradas de 14 módulos de apostilas, com o módulo e a página de origem |
+| **423 fichas de estudo** | Tiradas de 14 módulos de apostilas, com o módulo e a página de origem. Cada uma mostra se já foi revisada por um profissional |
 | **52 dentes** | Os 32 permanentes e os 20 decíduos, cada um com a própria ficha |
 | **41 recursos extras** | Anotações, listas, modos de estudo e acessibilidade. Todos começam desligados |
 | **Revisão** | Perguntas e cartões de memória nos planos pagos |
@@ -55,8 +55,12 @@ Atlas de anatomia humana em 3D, em português. Você abre uma parte do corpo, gi
 
 > [!IMPORTANT]
 > O Human3D é material de estudo. Ele não faz diagnóstico, não indica tratamento e não substitui aula, livro-texto nem a orientação de um profissional de saúde.
+>
+> É indicado para quem tem 16 anos ou mais, porque mostra a anatomia completa do corpo, inclusive a região íntima, só para estudo.
 
-Este repositório tem só a documentação. O código do site não é público.
+Achou algo errado, ilegal ou que fere o direito de alguém? [Denuncie aqui](https://human3d.pages.dev/denunciar), de graça e sem conta.
+
+O nome, o CPF e o endereço de quem responde pelo Human3D ficam no rodapé do site. Este repositório tem só a documentação. O código do site não é público.
 
 ## Fale com a gente
 

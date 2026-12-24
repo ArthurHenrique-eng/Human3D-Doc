@@ -15,29 +15,46 @@ Resumo da política. O texto que vale é o publicado em [human3d.pages.dev/priva
 - Favoritas, anotações e histórico só são guardados se você ligar esses recursos.
 - O cartão é digitado na página do Asaas, e o Human3D não guarda os dados dele.
 - Os dados ficam em servidores nos Estados Unidos.
+- Quem decide como os dados são usados é o responsável pelo Human3D, que a lei chama de controlador. O nome, o CPF e o endereço de quem responde pelo Human3D ficam no rodapé do site.
 
 ## O que é guardado
 
 | Dado | Para quê |
 | --- | --- |
-| Nome, e-mail e senha embaralhada | Criar e proteger a conta |
+| Nome, e-mail e senha embaralhada. Com o Google, também o endereço da sua foto | Criar e proteger a conta |
 | Plano, partes escolhidas e acessos extras | Abrir o que você tem direito a ver |
-| Valor, data e situação das cobranças | Controlar a assinatura |
+| Valor, data, forma e situação das cobranças, e o código do seu cadastro no Asaas | Controlar a assinatura e cumprir as regras fiscais e do consumidor |
+| Preferências, recursos ligados e estruturas que você já estudou | Deixar o site igual em todos os seus aparelhos |
 | Dados de estudo, só com o recurso ligado | Mostrar suas anotações, listas e progresso |
 | Versão dos Termos que você aceitou | Registrar o aceite |
-| Data, hora, endereço IP e navegador das entradas | Evitar invasão e abuso. Ficam por 6 meses, ou enquanto o aparelho continuar conectado |
+| Data, hora, endereço IP e navegador das entradas | Evitar invasão e abuso |
+| Chave do aplicativo de autenticação, só se você ligar a verificação em duas etapas | Conferir os códigos |
+
+Não pedimos dados de saúde. Evite escrever dados sensíveis, seus ou de pacientes, nas anotações.
+
+## Por quanto tempo
+
+| Dado | Prazo |
+| --- | --- |
+| Conta, plano, aceite e estudo | Enquanto a conta existir. Os de estudo você apaga quando quiser |
+| Pagamentos | 5 anos depois do pagamento |
+| Entradas na conta | 6 meses, ou enquanto o aparelho continuar conectado |
 
 ## Empresas que fazem o site funcionar
 
-| Empresa | Papel |
-| --- | --- |
-| Supabase | Login, banco de dados e entrega dos modelos 3D |
-| Render | Servidor que confere o plano e recebe os avisos de pagamento |
-| Cloudflare | Entrega das páginas |
-| Asaas | Pagamentos |
-| Google | Envio dos e-mails da conta, e a entrada, se você escolher entrar com o Google |
+| Empresa | Papel | Onde |
+| --- | --- | --- |
+| Supabase | Login, banco de dados e entrega dos modelos 3D | Estados Unidos |
+| Render | Servidor que confere o plano e recebe os avisos de pagamento | Estados Unidos |
+| Cloudflare | Entrega das páginas | Rede mundial |
+| Asaas | Pagamentos | Brasil |
+| Google | Envio dos e-mails da conta, e a entrada, se você escolher entrar com o Google | Estados Unidos |
+
+Nenhuma delas recebe os dados para fazer anúncio. A Política explica por que os dados saem do Brasil e o que a lei pede nesse caso (LGPD, art. 33).
 
 ## Seus direitos
+
+A Lei Geral de Proteção de Dados (LGPD, art. 18) garante, de graça: saber quais dados temos e receber uma cópia, corrigir, apagar o que for desnecessário, levar os dados para outro serviço, saber com quem foram compartilhados e se opor a um uso irregular.
 
 **Você mesmo faz pelo site:**
 
@@ -54,11 +71,11 @@ Resumo da política. O texto que vale é o publicado em [human3d.pages.dev/priva
 - Os valores já pagos não são devolvidos. Se você ainda está nos 7 dias para desistir de uma compra, [peça a desistência](wiki/Assinatura.md#desistir-em-7-dias) antes.
 - Os registros de pagamento ficam por 5 anos no Human3D, sem seu nome nem seu e-mail. O Asaas guarda os dados da cobrança pelo prazo dele.
 
-Se não resolver, você pode reclamar à [ANPD](https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados).
+Se não resolver, você pode reclamar à [Agência Nacional de Proteção de Dados (ANPD)](https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados).
 
 ## Idade
 
-Menores de 16 anos não podem criar conta. Quem tem 16 ou 17 anos precisa da autorização do responsável legal.
+Menores de 16 anos não podem criar conta. Quem tem 16 ou 17 anos precisa da autorização do responsável legal. Se você é responsável e descobriu uma conta criada sem autorização, peça a exclusão pelo link abaixo.
 
 ## Fale com a gente
 

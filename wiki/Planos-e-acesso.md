@@ -40,7 +40,7 @@ Abre outra parte do corpo por 30 dias. Ele conta no mês em que você usa, e o q
 | Detalhada | Todos os campos da ficha |
 | Total | Tudo da detalhada, mais as tabelas dos dentes e as perguntas ao contrário, da descrição para o nome |
 
-Para pagar, cancelar ou desistir, veja [Assinatura e pagamento](Assinatura.md).
+Para pagar, cancelar ou desistir, veja [Assinatura e pagamento](Assinatura.md). O Human3D é indicado para quem tem 16 anos ou mais.
 
 ## Fale com a gente
 

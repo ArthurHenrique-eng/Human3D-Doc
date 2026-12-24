@@ -16,7 +16,8 @@ Resumo das regras. O texto que vale é o publicado em [human3d.pages.dev/termos]
 - **Cancelar:** quando quiser, sem multa. O plano fica aberto até o fim do mês pago.
 - **Trocar de plano mensal:** vale a partir da próxima cobrança. O Vitalício vale na hora, depois do pagamento.
 - **Excluir a conta:** você mesmo faz, em Configurações, Conta. Vale na hora e não devolve valores já pagos.
-- **Desistir:** nos 7 dias depois de uma compra, com devolução do que foi pago nela.
+- **Conferir antes de pagar:** o site mostra o resumo do pedido, com o preço, a renovação e o direito de desistir, e deixa voltar para trocar de plano.
+- **Desistir:** nos 7 dias depois de uma compra, com devolução do que foi pago nela (Código de Defesa do Consumidor, art. 49).
 
 ## O que não é permitido
 
@@ -28,6 +29,22 @@ Resumo das regras. O texto que vale é o publicado em [human3d.pages.dev/termos]
 ## Direitos autorais
 
 Você pode estudar com os textos, imprimir para uso próprio e citar trechos com a fonte. Os modelos 3D seguem as licenças Creative Commons de cada autor, listadas em [Créditos e licenças](CREDITOS.md). Nada aqui diminui o que essas licenças permitem.
+
+## Idade indicada
+
+O Human3D é indicado para quem tem 16 anos ou mais, porque mostra a anatomia completa do corpo, inclusive a região íntima, só para estudo. A indicação é do próprio Human3D, não é classificação oficial.
+
+## Denunciar conteúdo
+
+Em [human3d.pages.dev/denunciar](https://human3d.pages.dev/denunciar), de graça e sem conta, você avisa de erro grave, uso sem autorização, conteúdo ilegal ou que fere direitos de crianças e adolescentes. A resposta sai em até 5 dias, com a decisão e o motivo. Quem não concorda pode pedir uma nova análise.
+
+## Versões dos textos
+
+Cada versão dos Termos e da Política fica guardada. Na própria página você baixa a versão atual e encontra as anteriores.
+
+## Quem responde
+
+O nome, o CPF e o endereço de quem responde pelo Human3D ficam no rodapé do site.
 
 ## Fale com a gente
 

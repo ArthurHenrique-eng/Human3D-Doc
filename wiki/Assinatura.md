@@ -11,6 +11,8 @@ Você resolve tudo em [Minha conta, Assinatura e pagamento](https://human3d.page
 
 ## Pagar
 
+Ao tocar em assinar, o site mostra o resumo do pedido: plano, preço, forma de pagamento, renovação e direito de desistir. Se algo estiver errado, é só voltar e trocar de plano. Nada é cobrado nessa etapa.
+
 | | Planos mensais | Vitalício |
 | --- | --- | --- |
 | **Forma** | Cartão de crédito | Pix ou cartão de crédito |
@@ -24,7 +26,7 @@ Sem multa e sem prazo mínimo. O cancelamento vale para as próximas cobranças:
 
 ## Desistir em 7 dias
 
-Nos 7 dias depois de uma compra, você pode desistir sem explicar o motivo e receber tudo de volta. Vale também para a primeira cobrança de um plano novo, depois de uma troca. Nesse caso, o acesso do plano termina na hora. O estorno vai para o mesmo meio de pagamento.
+Nos 7 dias depois de uma compra, você pode desistir sem explicar o motivo e receber tudo de volta. É um direito seu (Código de Defesa do Consumidor, art. 49). Vale também para a primeira cobrança de um plano novo, depois de uma troca. Nesse caso, o acesso do plano termina na hora. O estorno vai para o mesmo meio de pagamento.
 
 ## Trocar de plano
 

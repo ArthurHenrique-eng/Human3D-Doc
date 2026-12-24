@@ -41,9 +41,19 @@ Com o modelo em foco:
 
 Há mais teclas no recurso extra [Atalhos de teclado](wiki/Recursos-extras.md#atalhos-de-teclado).
 
+## O que já foi testado e o que falta
+
+Em 24 de dezembro de 2026, 27 páginas passaram por uma ferramenta automática, sem falhas, e as principais foram percorridas só com o teclado. Ferramenta automática acha só uma parte das barreiras. Ainda falta:
+
+- testar com pessoas que usam leitor de tela, como NVDA e VoiceOver;
+- descrever em voz alta cada peça do 3D. Por enquanto, o caminho é a lista de estruturas e a ficha;
+- tradução para Libras.
+
+A página [Acessibilidade](https://human3d.pages.dev/acessibilidade) do site traz a situação mais recente.
+
 ## Encontrou uma barreira?
 
-Escreva pelo link no fim desta página: diga a página, o que você tentou fazer e qual leitor de tela, navegador ou aparelho usa.
+Escreva pelo link no fim desta página. A resposta sai em até 5 dias. Conte a página, o que você tentou fazer e qual leitor de tela, navegador ou aparelho usa.
 
 ## Fale com a gente
 

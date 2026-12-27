@@ -42,6 +42,18 @@ O modelo ocupa a tela, e os controles ficam na ilha, no alto.
 - **Plano de corte:** abre o modelo ao meio nos planos sagital, coronal ou axial. Você move a posição do corte.
 - **Tirar a camada de fora:** mostra o que está por baixo, um nível de cada vez.
 
+## Os três níveis do modelo
+
+As estruturas e as fichas são as mesmas em todos. Muda só o detalhe do modelo.
+
+| Nível | O que muda | Quanto baixa por parte do corpo |
+| --- | --- | --- |
+| Leve | Abre mais rápido e gasta menos internet. É o que todo aparelho usa no começo | Até 1,5 MB |
+| Médio | Fibras dos músculos e vasos finos quase como no original | Até 3,5 MB |
+| Completo | Igual ao modelo original aos olhos. Pede uma boa placa de vídeo | Até 10 MB |
+
+Para usar o Médio ou o Completo, abra **Configurações, Modelos 3D** e toque em **Testar este aparelho**. O teste leva menos de um minuto e escolhe o maior nível que roda liso ali. A escolha vale só para aquele aparelho, e você volta para o Leve quando quiser. Se o 3D ficar lento depois, o site desce de nível sozinho.
+
 ## Vistas próprias
 
 A parte Quadril e pelve tem a vista **Pelve feminina**. Cabeça e pescoço tem **Orelha** e **Dentição decídua**.

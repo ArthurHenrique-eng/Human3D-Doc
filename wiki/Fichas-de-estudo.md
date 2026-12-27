@@ -17,6 +17,8 @@ Cada ficha reúne o que as apostilas dizem sobre uma estrutura.
 | Pernas e pés | 59 |
 | **Total** | **423** |
 
+São 414 estruturas diferentes. 8 delas aparecem em mais de uma parte do corpo e têm uma ficha em cada, por isso há mais fichas do que estruturas.
+
 ## O que a ficha mostra
 
 - O nome, o tipo e o sistema da estrutura.

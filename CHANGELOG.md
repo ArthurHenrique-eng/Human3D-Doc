@@ -9,6 +9,22 @@
 
 O que mudou no Human3D, do mais novo para o mais antigo.
 
+## 27 de dezembro de 2026
+
+**Planos**
+
+- Quem ainda não tem conta começa a assinar pelo cartão do plano. Depois do cadastro ou do login, o pedido volta aberto para conferir.
+- Antes de comprar, o site conta como as fichas são feitas e o que ainda falta revisar.
+
+**Site**
+
+- Cada página aparece no Google e nos aplicativos de mensagem com título, descrição e imagem próprios.
+- Endereço que não existe responde com erro 404 de verdade, na mesma tela de página não encontrada.
+- Os links "Planos" e "Plataforma" levam direto à seção certa, vindos de qualquer página.
+- Trocar de página não empurra mais o rodapé nem mostra a tela vazia.
+- No celular, o texto da história do corpo não cobre mais o modelo.
+- A história do corpo mostra o crédito do modelo 3D, com link para os créditos.
+
 ## 24 de dezembro de 2026
 
 **Compra**
@@ -31,6 +47,14 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Cada versão dos Termos e da Política pode ser baixada e continua disponível.
 - A cópia dos seus dados, em Configurações, Privacidade, agora traz tudo: cadastro, plano, pagamentos, aceites e entradas na conta.
 - Os prazos de guarda são cumpridos por uma limpeza automática, todos os dias.
+
+## 23 de dezembro de 2026
+
+**Modelos 3D**
+
+- Três níveis de detalhe: Leve, Médio e Completo. Todo aparelho começa no Leve, e um teste em Configurações, Modelos 3D, escolhe o melhor para o seu. Veja [Visualizador 3D](wiki/Visualizador.md#os-três-níveis-do-modelo).
+- Os arquivos ficaram com metade do tamanho e são baixados uma vez só por aparelho.
+- As configurações do 3D também abrem dentro do visualizador.
 
 ## 22 de dezembro de 2026
 

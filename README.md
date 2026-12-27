@@ -20,7 +20,7 @@ Atlas de anatomia humana em 3D, em português. Você abre uma parte do corpo, gi
 | | |
 | --- | --- |
 | **4 partes do corpo** | Cabeça e pescoço, tronco e braços, quadril e pelve, pernas e pés |
-| **423 fichas de estudo** | Tiradas de 14 módulos de apostilas, com o módulo e a página de origem. Cada uma mostra se já foi revisada por um profissional |
+| **423 fichas de estudo** | Sobre 414 estruturas, nas quatro partes. Tiradas de 14 módulos de apostilas, com o módulo e a página de origem. Cada uma mostra se já foi revisada por um profissional |
 | **52 dentes** | Os 32 permanentes e os 20 decíduos, cada um com a própria ficha |
 | **41 recursos extras** | Anotações, listas, modos de estudo e acessibilidade. Todos começam desligados |
 | **Revisão** | Perguntas e cartões de memória nos planos pagos |

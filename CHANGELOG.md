@@ -23,6 +23,10 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Link de confirmação ou de senha nova que venceu, ou que abriu em outro aparelho, agora explica o que houve e o que fazer.
 - Quem não recebeu a confirmação pede outro link na hora.
 
+**Acessibilidade**
+
+- Quem pede menos movimento no aparelho agora também abre o modelo 3D, sem animação. Antes, via só imagens.
+
 **Site**
 
 - Cada página aparece no Google e nos aplicativos de mensagem com título, descrição e imagem próprios.

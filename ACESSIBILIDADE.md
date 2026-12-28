@@ -12,7 +12,7 @@ A meta do Human3D é a WCAG 2.2, nível AA. O site funciona no computador e no c
 ## Sempre ligado
 
 - As páginas funcionam pelo teclado, com o foco visível.
-- Se o seu aparelho pede menos movimento, as animações são cortadas.
+- Se o seu aparelho pede menos movimento, as animações são cortadas e o modelo 3D só se mexe quando você mexe.
 - As estruturas do 3D também estão em uma lista com busca, para quem não usa o mouse.
 - Em aparelhos que não conseguem mostrar o 3D, o site abre uma versão leve.
 

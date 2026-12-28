@@ -56,7 +56,7 @@ Para usar o Médio ou o Completo, abra **Configurações, Modelos 3D** e toque e
 
 ## Vistas próprias
 
-A parte Quadril e pelve tem a vista **Pelve feminina**. Cabeça e pescoço tem **Orelha** e **Dentição decídua**.
+A parte Quadril e pelve tem a vista **Pelve feminina**. Cabeça e pescoço tem **Olho**, **Orelha** e **Dentição decídua**.
 
 ## Modos extras
 

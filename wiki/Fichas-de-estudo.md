@@ -23,9 +23,11 @@ São 414 estruturas diferentes. 8 delas aparecem em mais de uma parte do corpo e
 
 - O nome, o tipo e o sistema da estrutura.
 - Os dados de estudo, que mudam com o tipo. Um osso traz os acidentes ósseos, por exemplo.
+- Blocos de outras apostilas sobre a mesma estrutura, quando existem: histologia, anatomia de superfície, variações, síndromes e outros. Cada bloco tem a sua fonte.
 - Ligações para outras estruturas, nos nomes sublinhados.
 - A fonte: o módulo e a página da apostila.
 - A situação da revisão do texto. Hoje todas dizem "Conferida com a apostila. Ainda não revisada por um profissional da área."
+- O que já foi corrigido naquela ficha, com a data.
 - O link **Avisar um erro**, que já abre o aviso com a ficha indicada.
 
 ## Quem escreveu
@@ -36,10 +38,21 @@ As apostilas foram feitas pelo responsável pelo Human3D com ajuda de inteligên
 
 Os 32 permanentes e os 20 decíduos têm fichas próprias, com blocos como morfologia, medidas, anatomia interna e erupção, conforme o dente. Quando os módulos dão valores diferentes para a erupção dos decíduos, vale a faixa do Módulo 13, e a nota mostra o valor do Módulo 14.
 
+## Correções
+
+A página [Correções](https://human3d.pages.dev/correcoes) lista tudo o que já mudou, o valor antigo, o novo e o motivo.
+
+- **Incisivos centrais inferiores (31 e 41):** medida vestibulolingual da coroa.
+- **Incisivos laterais inferiores (32 e 42):** medida vestibulolingual da coroa.
+- **Primeiros molares inferiores de leite (74 e 84):** idade em que a raiz fica completa.
+- **Intestino delgado e intestino grosso:** nome das peças no modelo 3D.
+- **Referências:** ano do livro Anatomia Humana, da UFSC.
+- **18 dos 20 dentes de leite:** idade da erupção.
+
 ## Limites atuais
 
 - Algumas fichas não têm peça no modelo 3D, porque as bases usadas não trazem aquela estrutura. A ficha abre do mesmo jeito.
-- Muitas peças do modelo ainda não têm ficha. Elas aparecem com o nome, sem texto.
+- Muitas peças do modelo não têm ficha própria. Quando uma ficha fala da peça, o painel leva até ela, e quando a apostila descreve a peça, o texto aparece ali. As outras aparecem só com o nome.
 - Pode haver erro ou simplificação. Confira na fonte antes de usar em prova ou trabalho, e [avise se achar algo errado](../CONTRIBUTING.md).
 
 As obras citadas estão em [Referências](../REFERENCIAS.md).

@@ -25,6 +25,21 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - No celular, o texto da história do corpo não cobre mais o modelo.
 - A história do corpo mostra o crédito do modelo 3D, com link para os créditos.
 
+**Modelos 3D**
+
+- Vista nova do olho por dentro, com córnea, íris, lente, corpo ciliar, corpo vítreo, retina e outras partes.
+- Jejuno e íleo, ceco, reto e canal anal viraram peças separadas.
+- Entraram os ductos cístico e hepáticos, o corpo caloso, os músculos aritenóideos oblíquos e puborretais e as cartilagens cuneiformes.
+- A peça sem ficha própria leva às fichas que falam dela.
+
+**Fichas**
+
+- As fichas ganharam o que as apostilas dizem sobre histologia, anatomia de superfície, pulsos, variações, fáscias, espaços, núcleos do cérebro, síndromes e irrigação dos dentes, cada bloco com a sua fonte.
+- Peças como a fossa cubital e o trígono carótico mostram o texto da apostila sobre elas.
+- A fonte de cada ficha mostra o título inteiro da seção.
+- As [referências](REFERENCIAS.md) ganharam edição, ano, ISBN e link conferidos. O livro da UFSC é de 2014, não de 2020, e o da UNIVASF agora tem o nome do autor.
+- A página [Correções](https://human3d.pages.dev/correcoes) mostra o que já foi corrigido e por quê. As primeiras são de dentes: a medida de quatro incisivos inferiores e a idade da raiz de dois molares de leite.
+
 ## 24 de dezembro de 2026
 
 **Compra**

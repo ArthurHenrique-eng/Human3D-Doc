@@ -12,8 +12,8 @@ Os modelos 3D vêm de bases abertas. A lista completa, com cada peça usada, est
 | Fonte | Onde aparece | Licença |
 | --- | --- | --- |
 | [Z-Anatomy](https://github.com/LluisV/Z-Anatomy) | Modelo principal das quatro partes do corpo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br) |
-| [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html) | Corpo da página inicial, imagens de abertura e base do Z-Anatomy | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
-| [Human Reference Atlas](https://humanatlas.io/3d-reference-library) | Pelve feminina e cartilagem dos joelhos | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
+| [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html) | Corpo da página inicial, imagens de abertura, base do Z-Anatomy e algumas peças do modelo principal | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
+| [Human Reference Atlas](https://humanatlas.io/3d-reference-library) | Olho, pelve feminina e cartilagem dos joelhos | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
 | [OpenEar](https://doi.org/10.5281/zenodo.1473724) | Orelha | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
 | University of Dundee, School of Dentistry (@DundeeDental, no Sketchfab) | Dentição decídua e terceiros molares | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
 

@@ -41,6 +41,7 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Endereço que não existe responde com erro 404 de verdade, na mesma tela de página não encontrada.
 - Os links "Planos" e "Plataforma" levam direto à seção certa, vindos de qualquer página.
 - Trocar de página não empurra mais o rodapé nem mostra a tela vazia.
+- A página inicial baixa menos da metade do que baixava. Músculos, ossos, vasos e órgãos só vêm quando você começa a rolar.
 - No celular, o texto da história do corpo não cobre mais o modelo.
 - A história do corpo mostra o crédito do modelo 3D, com link para os créditos.
 

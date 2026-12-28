@@ -22,6 +22,9 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 
 - Link de confirmação ou de senha nova que venceu, ou que abriu em outro aparelho, agora explica o que houve e o que fazer.
 - Quem não recebeu a confirmação pede outro link na hora.
+- Sair da conta não fica mais esperando o servidor. O que já está na conta sai do aparelho, e o que só existe ali só é apagado se você pedir.
+- O **Modo discreto** também esconde nome e e-mail nos comprovantes. Na impressão, eles aparecem.
+- [Configurações](https://human3d.pages.dev/configuracoes) mostra quantos recursos extras há em cada assunto e quantos você ligou.
 
 **Acessibilidade**
 

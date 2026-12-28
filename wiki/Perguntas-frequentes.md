@@ -31,7 +31,11 @@ Feche outras abas, atualize o navegador e confira se a aceleração de hardware 
 
 ## Paguei e o plano não abriu
 
-A confirmação costuma levar segundos. Se passar de um dia, fale pelo [suporte](../SUPPORT.md).
+A confirmação costuma levar segundos. Se demorar, toque em **Verificar meu pagamento**, em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura). O site pergunta ao Asaas na hora e, se precisar, abre o e-mail para o suporte já com um código no assunto.
+
+## Perdi o celular da verificação em duas etapas
+
+Entre com o código do aplicativo reserva. Sem ele, escreva do e-mail da sua conta pelo link que aparece na tela do código. Por segurança, a verificação só sai depois de pelo menos 3 dias.
 
 ## Se eu trocar de plano, quando muda?
 

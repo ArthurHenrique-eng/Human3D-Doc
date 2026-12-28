@@ -26,6 +26,9 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 **Acessibilidade**
 
 - Quem pede menos movimento no aparelho agora também abre o modelo 3D, sem animação. Antes, via só imagens.
+- No celular, as opções de tema abriam com o começo cortado no alto da tela. Agora abrem dentro da ilha.
+- Com a tela deitada ou muito ampliada, a ilha rola por dentro e nenhum botão fica fora de alcance.
+- O foco do teclado ficou visível na ilha, e abrir a ilha pelo toque leva o leitor de tela direto à navegação.
 
 **Site**
 

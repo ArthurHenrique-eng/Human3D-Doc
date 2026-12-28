@@ -9,6 +9,12 @@
 
 O que mudou no Human3D, do mais novo para o mais antigo.
 
+## 28 de dezembro de 2026
+
+**Fichas**
+
+- A página inicial, a da plataforma e a Sobre agora dizem com exatidão o que o clique entrega: há 414 estruturas com ficha, e outras peças do 3D mostram só o nome ou levam a uma ficha relacionada.
+
 ## 27 de dezembro de 2026
 
 **Planos**

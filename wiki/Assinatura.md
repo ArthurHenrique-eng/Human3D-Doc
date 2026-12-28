@@ -20,6 +20,20 @@ Ao tocar em assinar, o site mostra o resumo do pedido: plano, preço, forma de p
 
 O pagamento é feito na página do Asaas. O plano abre quando o Asaas confirma o pagamento, o que costuma levar segundos.
 
+## Se você pagou e o plano não abriu
+
+Em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura), toque em **Verificar meu pagamento**. O site pergunta ao Asaas na hora e responde uma destas coisas:
+
+| Resposta | O que quer dizer |
+| --- | --- |
+| **Confirmado** | O plano abre na mesma hora |
+| **Ainda não confirmado** ou **em análise** | O Asaas ainda não liberou. O plano abre sozinho quando ele confirmar |
+| **Valor menor** | O que foi pago é menos que o preço do plano. Escreva para o suporte |
+| **Prazo terminado** ou **compra cancelada** | Não houve pagamento e nada foi cobrado |
+| **Devolvido** | O pagamento voltou para você, então não abre o plano |
+
+Se o Asaas estiver fora do ar, nada muda na sua conta: tente de novo em alguns minutos.
+
 ## Comprovantes
 
 Cada pagamento confirmado gera um comprovante em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura), com o plano, o valor, a data, a próxima cobrança, o prazo para desistir e a versão dos Termos que você aceitou. Cancelar, trocar de plano, desistir e receber uma devolução também geram um. Salve em PDF e guarde, porque eles saem junto se você excluir a conta. O comprovante não é nota fiscal.

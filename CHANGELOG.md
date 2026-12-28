@@ -15,6 +15,7 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 
 - Quem ainda não tem conta começa a assinar pelo cartão do plano. Depois do cadastro ou do login, o pedido volta aberto para conferir.
 - Antes de comprar, o site conta como as fichas são feitas e o que ainda falta revisar.
+- Pagou e o plano não abriu? O botão **Verificar meu pagamento**, em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura), pergunta ao Asaas na hora e explica o que aconteceu.
 
 **Site**
 

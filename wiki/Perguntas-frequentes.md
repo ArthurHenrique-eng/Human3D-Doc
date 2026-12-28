@@ -19,7 +19,15 @@ A conta diz ao servidor quais partes o seu plano abre.
 
 ## O e-mail de confirmação não chegou
 
-Olhe a caixa de spam e confira se o endereço foi digitado certo. Você também pode entrar com o Google.
+Olhe a caixa de spam e confira se o endereço foi digitado certo. Se precisar, toque em **Enviar outro link**, na tela do cadastro ou ao tentar entrar. Você também pode entrar com o Google.
+
+## O link do e-mail diz que venceu
+
+Ele vale uma vez só e por pouco tempo. Tente entrar: se o e-mail ainda não estiver confirmado, a tela oferece outro link. Para a senha, peça de novo em **Esqueci minha senha**.
+
+## Criei a conta com e-mail e senha. Posso entrar com o Google?
+
+Sim, se for o mesmo endereço. É a mesma conta, com o mesmo plano e as mesmas anotações.
 
 ## Apareceu "O servidor está acordando"
 

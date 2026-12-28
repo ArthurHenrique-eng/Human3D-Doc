@@ -18,6 +18,11 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - Pagou e o plano não abriu? O botão **Verificar meu pagamento**, em [Assinatura e pagamento](https://human3d.pages.dev/conta/assinatura), pergunta ao Asaas na hora e explica o que aconteceu.
 - Os e-mails de ajuda e de denúncia já abrem com um código no assunto. Use o mesmo código para falar do pedido de novo.
 
+**Conta**
+
+- Link de confirmação ou de senha nova que venceu, ou que abriu em outro aparelho, agora explica o que houve e o que fazer.
+- Quem não recebeu a confirmação pede outro link na hora.
+
 **Site**
 
 - Cada página aparece no Google e nos aplicativos de mensagem com título, descrição e imagem próprios.

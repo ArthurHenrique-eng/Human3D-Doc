@@ -29,6 +29,8 @@ O que mudou no Human3D, do mais novo para o mais antigo.
 - No celular, as opções de tema abriam com o começo cortado no alto da tela. Agora abrem dentro da ilha.
 - Com a tela deitada ou muito ampliada, a ilha rola por dentro e nenhum botão fica fora de alcance.
 - O foco do teclado ficou visível na ilha, e abrir a ilha pelo toque leva o leitor de tela direto à navegação.
+- Em celulares estreitos, a barra do visualizador 3D passava da tela e cortava os botões das pontas. Agora cabe inteira.
+- "Texto maior" não empurra mais a página para o lado nem corta botões da ficha.
 
 **Site**
 
